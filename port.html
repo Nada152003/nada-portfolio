@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nada Ayman | Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <style>
+    /* -------- RESET -------- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    a { text-decoration: none; color: inherit; }
+
+    /* -------- NAVBAR -------- */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: #222;
+      color: #fff;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+    }
+
+    header h1 { font-size: 20px; }
+    nav a {
+      margin: 0 15px;
+      color: #fff;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover { color: #00adb5; }
+
+    /* -------- HERO -------- */
+    .hero {
+      height: 100vh;
+      background: linear-gradient(to right, #00adb5, #393e46);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+    .hero h2 {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+    .hero p { font-size: 20px; }
+
+    /* -------- SECTIONS -------- */
+    section {
+      padding: 80px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 28px;
+      color: #00adb5;
+    }
+
+    /* -------- SKILLS -------- */
+    .skills ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      list-style: none;
+    }
+
+    .skills li {
+      background: #fff;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .skills li:hover { transform: translateY(-5px); }
+
+    /* -------- PROJECTS -------- */
+    .projects-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .project {
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .project:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+    }
+    .project h3 { margin-bottom: 10px; color: #393e46; }
+
+    /* -------- CONTACT -------- */
+    .contact p {
+      margin: 10px 0;
+      font-size: 18px;
+    }
+    .contact i { margin-right: 10px; color: #00adb5; }
+
+    /* -------- FOOTER -------- */
+    footer {
+      text-align: center;
+      background: #222;
+      color: #fff;
+      padding: 15px;
+    }
+
+    /* -------- RESPONSIVE -------- */
+    @media(max-width: 768px) {
+      header { flex-direction: column; }
+      nav { margin-top: 10px; }
+      .hero h2 { font-size: 28px; }
+      .hero p { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <h1>My Portfolio</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <div class="hero">
+    <h2>Hi, I'm Nada Ayman 👩‍💻</h2>
+    <p>Computer Science Student | Web Developer | AI Enthusiast</p>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am a Computer Science student at MSA University,
+      passionate about web development, AI, and building impactful software solutions.
+    </p>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="skills">
+    <h2>Technical Skills</h2>
+    <ul>
+      <li><b>Languages:</b> HTML, CSS, JavaScript, PHP, Python, C++, C#, TypeScript</li>
+      <li><b>Frameworks:</b> ReactJS, Bootstrap, Tailwind, Node.js, NestJS, ExpressJS</li>
+      <li><b>Databases:</b> MySQL, MongoDB</li>
+      <li><b>Tools:</b> VS Code, Visual Studio, .NET Framework</li>
+    </ul>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects-container">
+      <div class="project">
+        <h3>Asthma-Aware Route Planner</h3>
+        <p>Smart routing system for asthma patients using real-time data (Python, React, Node.js, MongoDB).</p>
+      </div>
+      <div class="project">
+        <h3>MAAT Tourism Platform</h3>
+        <p>Booking platform with dashboards and JWT authentication (Laravel, React, Node.js, MongoDB).</p>
+      </div>
+      <div class="project">
+        <h3>E-Learning Nursery Platform</h3>
+        <p>Microservices app for managing courses and assignments (NestJS, React, MongoDB).</p>
+      </div>
+      <div class="project">
+        <h3>Interactive Habitat Simulator</h3>
+        <p>Gesture and emotion-based simulator for children’s education (TUIO, AI recognition).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p><i class="fa-solid fa-phone"></i> +20 1272871404</p>
+    <p><i class="fa-solid fa-envelope"></i> <a href="mailto:nada.ayman.dev@gmail.com">nada.ayman.dev@gmail.com</a></p>
+    <p><i class="fa-brands fa-linkedin"></i> <a href="https://linkedin.com/in/nada-ayman" target="_blank">LinkedIn</a></p>
+    <p><i class="fa-brands fa-github"></i> <a href="https://github.com/Nada152003" target="_blank">GitHub</a></p>
+    <p><i class="fa-solid fa-location-dot"></i> Shubra, Cairo</p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Nada Ayman. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
